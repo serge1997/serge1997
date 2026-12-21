@@ -1,4 +1,4 @@
-[21:27, 20/12/2026] Serge Gogo: <div align="center">
+<div align="center">
  
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1f2a44&height=160&section=header&text=SERGE%20GOGO&fontSize=64&fontColor=e6edf3&fontAlignY=45&desc=Back-end%20%C2%B7%20Distributed%20Systems%20%C2%B7%20Go%20%C2%B7%20PHP%20%C2%B7%20Node&descSize=16&descAlignY=72&descAlign=50" width="100%"/>
  
