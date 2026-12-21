@@ -29,13 +29,11 @@ I care about the part of a system nobody sees: how services talk to each other, 
 ---
  
 ### Selected work
- 
+
 | | |
 |---|---|
-| **[API Gateway](https://github.com/serge1997/apigateway)**<br>API Gateway written in Go that protects microservices from overload and cascading failures. Per-service rate limiting (token bucket and sliding window), circuit breakers, retry with backoff and configurable middleware pipelines, all driven by a single YAML file with no code changes.<br>
-Go · Docker · YAML | **[go-ddd](https://github.com/serge1997/go-ddd)**<br>A Domain-Driven Design reference project in Go, showing how to keep business rules isolated from frameworks and databases. It covers aggregates referenced by ID, use cases with injected repositories, read DTOs, versioned migrations, and a transactional outbox with background workers.
-Go GORM MySQL Atlas|
-| **[Project name](https://github.com/serge1997/REPO)**<br>Short description of what it does and the problem it solves.<br>Go Concurrency | **[Project name](https://github.com/serge1997/REPO)**<br>Short description of what it does and the problem it solves.<br>Kubernetes Prometheus Grafana |
+| **[API Gateway](https://github.com/serge1997/apigateway)**<br>API Gateway written in Go that protects microservices from overload and cascading failures. Per-service rate limiting (token bucket and sliding window), circuit breakers, retry with backoff and configurable middleware pipelines, all driven by a single YAML file with no code changes.<br>Go · Docker · YAML | **[go-ddd](https://github.com/serge1997/go-ddd)**<br>A Domain-Driven Design reference project in Go, showing how to keep business rules isolated from frameworks and databases. It covers aggregates referenced by ID, use cases with injected repositories, read DTOs, versioned migrations, and a transactional outbox with background workers.<br>Go · GORM · MySQL · Atlas |
+| **[Project name](https://github.com/serge1997/REPO)**<br>Short description of what it does and the problem it solves.<br>Go · Concurrency | **[Project name](https://github.com/serge1997/REPO)**<br>Short description of what it does and the problem it solves.<br>Kubernetes · Prometheus · Grafana |
  
 ---
  
