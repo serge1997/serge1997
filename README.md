@@ -40,7 +40,6 @@ I care about the part of a system nobody sees: how services talk to each other, 
 ### Currently studying
  
 - *Kubernetes in Action*: next step is running my services locally on Kubernetes, with logs shipped through Alloy to Loki and metrics scraped by Prometheus, all in Grafana
-- *Concurrency in Go*: producer-consumer pipelines, heartbeats, graceful shutdown
  
 <div align="center">
  
