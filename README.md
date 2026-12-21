@@ -17,7 +17,7 @@ I care about the part of a system nobody sees: how services talk to each other, 
 | | |
 |---|---|
 | *Languages* | Go / PHP / JavaScript (Node.js) / SQL |
-| *Back-end* | Laravel / REST APIs / Swoole / GORM |
+| *Back-end* | Laravel / NestJS / Fiber / gRPC / REST APIs / Swoole / GORM |
 | *Messaging* | Apache Kafka / AWS SQS / AWS SNS |
 | *Architecture* | Microservices / API Gateway / Circuit Breaker / Rate Limiting |
 | *Infra* | Docker / Docker Compose / Kubernetes / AWS |
